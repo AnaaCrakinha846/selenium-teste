@@ -1,0 +1,74 @@
+ Botão "Buscar dados"
+Objetivo: verificar se o botão executa a ação de busca.
+Elemento testado:
+ Botão com texto Buscar dados
+Passos:
+Selecionar uma data no calendário.
+
+
+Clicar no botão Buscar dados.
+
+
+Resultado:
+O botão responde ao clique.
+
+
+A função buscarPorData() é chamada.
+
+
+O sistema tenta carregar os dados.
+Exibição dos indicadores de monitoramento
+Objetivo: verificar se os indicadores aparecem quando existem dados.
+Indicadores testados:
+Volume de Água
+
+
+Turbidez
+
+
+Qualidade da Água (TDS)
+
+
+Passos:
+Realizar a busca de dados.
+
+
+Verificar se os cards aparecem.
+
+
+Resultado:
+Os três cards(vlume, turbidez e qualidade) aparecem na tela
+
+
+
+Cada card mostra:
+
+
+valor numérico
+
+
+status
+
+
+ícone de análise.
+Seleção de data no calendário
+Objetivo: verificar se o usuário consegue selecionar uma data.
+Elemento testado: ion-datetime
+Passos:
+Abrir a dashboard.
+
+
+Clicar no campo de data.
+
+
+Selecionar um dia no calendário.
+
+
+Resultado esperado:
+O calendário abre.
+
+
+O usuário consegue selecionar uma data.
+
+
+A data fica registrada no campo.
